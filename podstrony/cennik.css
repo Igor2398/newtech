@@ -1,0 +1,43 @@
+.cennik-container {
+    width: 70%;
+    margin: 150px auto;
+    text-align: center;
+}
+
+.cennik-container h1 {
+    font-size: 40px;
+    margin-bottom: 50px;
+    color: #00ff37;
+}
+
+.cennik-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.cennik-table th, .cennik-table td {
+    border: 1px solid #00ff37;
+    padding: 15px 20px;
+    font-size: 18px;
+}
+
+.cennik-table th {
+    background-color: #00ff37;
+    color: black;
+}
+
+.cennik-table td {
+    background-color: #0a0a0a;
+    color: #e0e0e0;
+}
+
+@media (max-width: 951px) {
+    .cennik-container {
+        width: 90%;
+    }
+
+    .cennik-table th, .cennik-table td {
+        font-size: 16px;
+        padding: 12px;
+    }
+}

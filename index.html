@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Liceum New Technology – innowacyjne podejście do nauki. Profile Programista oraz Robotyk. Dołącz do nas!" />
+    <meta name="keywords" content="liceum, nowoczesna szkoła, edukacja, Liceum New Technology, szkoła średnia, rekrutacja technikum, programowanie i robotyka" />
+    <meta name="author" content="New Technology" />
+    <link rel="icon" href="grafika_2/new_tech_icon2.png" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anonymous+Pro:ital,wght@0,400;0,700;1,400;1,700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=League+Spartan:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="fontello/css/fontello.css">
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="other.css">
+    <meta name="robots" content="index, follow" />
+    <meta property="og:title" content="Liceum New Technology – innowacyjne podejście do nauki" />
+    <meta property="og:description" content="Klasa programista. Nowoczesne Liceum z pasją!" />
+    <!-- <meta property="og:image" content="https://twojastrona.pl/grafika_2/new_tech_icon2.png" /> -->
+    <meta property="og:url" content="https://newtech.edu.pl" />
+    <meta property="og:type" content="website" />
+    <title>Kursy New Technology</title>
+</head>
+<body>
+    <header>
+        <a href="index.html"><img src="grafika_2/logo_liceum.png" alt="Logo Kursy New Technology"></a>
+        <nav class="navbar">
+            <ul class="nav_list">
+                <li><a href="#footer">kontakt</a></li>
+                <li class="down_list" id="important_button"><a href="zapisy.html">zapisy</a></li>
+                <li><a href="./podstrony/kadra.html">kadra</a></li>
+                <li id="important_button"><a href="./podstrony/cennik.html">cennik</a></li>
+            </ul>
+        </nav>
+        <button class="hamburger">
+            <span class="hamburger_box">
+                <span class="hamburger_inner"></span>
+            </span>
+        </button>
+    </header>
+
+    <main>
+        <button class="go_up">&#8593;</button>
+        <div class="des-box"></div>
+
+        <div class="main_container">
+            <div class="main_box">
+                <div class="text-box">
+                    <div class="typewriter">
+                        <p id="text" class="desc-text"></p>
+                        <div class="cursor"></div>
+                    </div>
+                    <h1>kursy<br>programowania i robotyki</h1>
+                    <p class="desc-text-h">Dwa niezależne światy, jedna pasja – technologia</p>
+                    <div class="buttons-box">
+                        <button id="kierunki">nasza oferta</button>
+                        <button onclick="location.href='zapisy.html'">zapisy</button>
+                    </div>
+                </div>
+                <div class="media-box">
+                    <a href="https://www.facebook.com/profile.php?id=100090300982602"><img src="grafika_2/fac_icon.png" alt="Facebook link"></a>
+                    <a href="https://www.instagram.com/new_tech9155/"><img src="grafika_2/insta_icon.png" alt="Instagram link"></a>
+                    <a href="https://www.tiktok.com/@technikum.new.technology"><img src="grafika_2/tikTok_icon.png" alt="TikTok link"></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="kierunki_container" id="oferta">
+            <div class="kierunki-left">
+                <p class="desc-text">oferta edukacyjna</p>
+                <h2><span class="arr">&rarr;</span>nasze kursy</h2>
+                <p class="desc-text-h desc-other">
+                    Prowadzimy dwa niezależne dwustopniowe kursy: <strong>programowania</strong> oraz <strong>robotyki</strong>. Każdy z nich ma własny program i poziomy zaawansowania. Uczestnicy kursów programowania uczą się tworzenia aplikacji, gier, stron internetowych i systemów backendowych. Kurs robotyki koncentruje się na budowie i konfiguracji robotów z wykorzystaniem zestawów LEGO oraz platform takich jak Arduino czy Raspberry Pi.
+                </p>
+                <p class="desc-text-h desc-other">
+                    Choć kursy są odrębne, łączą się w wybranych projektach zespołowych – grupa robotyczna może odpowiadać za konstrukcję i elektronikę robota, a grupa programistyczna za stworzenie kodu sterującego jego działaniem. To praktyczne doświadczenie współpracy technicznej w zespole.
+                </p>
+                <div class="kierunki-box">
+                    <a href="#"><img src="grafika_2/koder.png" alt="Programowanie"><span>kursy<br>programistyczne</span></a>
+                    <a href="#"><img src="grafika_2/robotyka.png" alt="Robotyka"><span>kursy<br>robotyczne</span></a>
+                </div>
+            </div>
+            <div class="kierunki-right"></div>
+        </div>
+
+        <div class="innowacje_container">
+            <div class="innowacje-info">
+                <p class="desc-text">programowanie i robotyka</p>
+                <h2><span class="arr">&rarr;</span>czego uczymy?</h2>
+                <p class="desc-text-h desc-other">
+                    Kursy programistyczne uczą od podstaw języków takich jak Python i C++, z naciskiem na tworzenie aplikacji desktopowych, mobilnych oraz webowych. Uczestnicy uczą się myślenia algorytmicznego, pracy w zespole i korzystania z nowoczesnych narzędzi developerskich. Kursy przygotowują także do egzaminów zawodowych INF.03 oraz INF.04.
+                </p>
+                <p class="desc-text-h desc-other">
+                    Kursy robotyki rozpoczynają się od pracy z zestawami LEGO Spike Prime, przechodząc do sterowania mikrokontrolerami i budowy zaawansowanych układów z Arduino i Raspberry Pi. Zaawansowana grupa przygotowywana jest do udziału w międzynarodowych zawodach FTC.
+                </p>
+                <p class="desc-text-h desc-other">
+                    Wybrane projekty realizowane są wspólnie przez obie grupy – konstruktorzy robotów współpracują z programistami, by stworzyć działającego robota realizującego konkretne zadanie. To forma interdyscyplinarnej współpracy zbliżonej do pracy w zespole inżynierskim.
+                </p>
+
+                <div class="innowacje-buttons">
+                    <a href="./podstrony/kierunki/programista1st.html"><div class="in-box"><span class="technik">programowanie<br>1. stopnia</span><h3>Python<br>C++</h3></div></a>
+                    <a href="./podstrony/kierunki/robotyk1st.html"><div class="in-box"><span class="technik">robotyka<br>1. stopnia</span><h3>LEGO</h3></div></a>
+                    <a href="./podstrony/kierunki/programista2st.html"><div class="in-box"><span class="technik">programowanie<br>2. stopnia</span><h3>Technik programista<br>Programowanie w robotyce</h3></div></a>
+                    <a href="./podstrony/kierunki/robotyk2st.html"><div class="in-box"><span class="technik">robotyka<br>2. stopnia</span><h3>Arduino<br>FTC</h3></div></a>
+                    <a href="#"><div class="in-box"><span class="technik">młody<br>inżynier</span><h3>podstawy elektroniki i mechaniki</h3></div></a>
+                     <a href="#"><div class="in-box"><span class="technik">Kursy do egzaminów</span><h3>INF.02<br>INF.03<br>INF.04</h3></div></a>
+                    <a href="#"><div class="in-box"><span class="technik">projekty</span><h3>wspólna<br>realizacja<br>z robotyką</h3></div></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="zdjecia-box">
+            <img src="grafika_2/roboty_tlo.png" alt="Roboty na kursach">
+        </div>
+
+        <div class="cyfrowe-nauczanie">
+            <div class="cyfrowe-info">
+                <div class="cyfrowe-left">
+                    <img src="grafika_2/cyfrowe_nauczanie.png" alt="">
+                </div>
+                <div class="cyfrowe-right">
+                    <p class="desc-text">edukacja cyfrowa</p>
+                    <h2><span class="arr">&rarr;</span>uczymy przyszłości</h2>
+                    <p class="desc-text-h desc-other">
+                        Wykorzystujemy nowoczesne technologie i metodologię STEAM, by nauka była angażująca i skuteczna. Pracujemy na realnych projektach, ucząc kreatywnego myślenia, kodowania i budowania robotów, które działają.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer id="footer">
+        <div class="left-footer">
+            <h4><span class="arr">&rarr;</span>Kontakt:</h4>
+            <p><i class="demo-icon icon-location"></i>Kraków, NASZA ULICA</p>
+            <p><i class="demo-icon icon-phone"></i>NASZ TELEFON</p>
+            <p><i class="demo-icon icon-table"></i>NASZMAIL@newtech.edu.pl</p>
+        </div>
+        <div class="right-footer">
+            <h4><span class="arr">&rarr;</span>New Technology:</h4>
+            <p>NIP: NASZ NIP</p>
+            <p>Konto: NASZE KONTO</p>
+        </div>
+        <div class="media-footer">
+            <h4><span class="arr">&rarr;</span>Media Społecznościowe:</h4>
+            <div>
+                <a href="https://www.instagram.com/new_tech9155/" class="instagram2"><img src="grafika_2/insta_icon.png" alt="Instagram"></a>
+                <a href="https://www.facebook.com/profile.php?id=100090300982602" class="face2"><img src="grafika_2/fac_icon.png" alt="Facebook"></a>
+                <a href="https://www.tiktok.com/@technikum.new.technology" class="tiktok2"><img src="grafika_2/tikTok_icon.png" alt="TikTok"></a>
+            </div>
+            <a href="podstrony/polityka_prywatnosci.html" class="polityka"><span class="arr">&rarr;</span>Polityka Prywatności</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

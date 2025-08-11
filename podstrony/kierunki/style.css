@@ -1,0 +1,146 @@
+body{
+    overflow-x: hidden;
+    background: #020202;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    padding: 30px 20%;
+    box-sizing: border-box;
+    margin: 0;
+    font-family: "Anonymous Pro", monospace;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 2px;
+    color: white;
+}
+p{
+    font-family: "Roboto", sans-serif!important;
+    font-weight: 400;
+    color: rgb(231, 231, 231);
+    font-weight: 18px;
+}
+.desc-test-h{
+    font-family: "Roboto", sans-serif!important;
+    background-color: #020202b8;
+    color: rgb(231, 231, 231);
+    font-weight: 400;
+    font-weight: 18px;
+}
+a{
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+}
+.desc-text{
+    letter-spacing: 5px;
+}
+h1{
+    font-size: 35px;
+    padding: 8px 15px;
+    color: #ffffff;
+    background-color: #ff00a6;
+    display: inline-block;
+}
+h2{
+    font-size: 25px;
+    color: #00ff37;
+}
+p{
+    font-size: 16px;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    box-shadow: inset 0 0 5px;
+    background: black;
+}
+::-webkit-scrollbar-thumb {
+    background: #cf04be;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #cf04be; 
+}
+main{
+    position: relative;
+}
+.desc-text{
+    margin: 0;
+    color: #00ff37;
+}
+.arr{
+    color: #ff00a6;
+    margin-right: 10px;
+    transition: .4s ease;
+}
+section{
+    margin: 100px 0px;
+    width: 100%;
+}
+.egzamin{
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    font-weight: bold;
+    color: #ff00a6;
+}
+.egzamin-2{
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    font-weight: bold;
+}
+.kwalifikacja{
+    background-color: #00ff37;
+    padding: 5px 10px;
+    margin-right: 20px;
+    color: #020202;
+}
+a{
+   background-color: #ff00a6;
+   padding: 5px 10px;
+}
+section>img{
+    width: 100%;
+}
+.box {
+    position: absolute;
+    width: calc(100vw / 5); /* siatka 5x4 = 20 */
+    height: calc(100% / 20);
+    background-color: transparent;
+    z-index: -1;
+    transition: background-color 0.5s;
+}
+
+.active {
+    background-color: rgba(255, 0, 191, 0.2);
+}
+
+@media (max-width: 951px) {
+    body{
+        padding: 20px 10%;
+    }
+    a{
+        text-align: center;
+    }
+}
+.poznaj-innowacje{
+    margin: 50px;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+.poznaj-innowacje>span{
+    background-color: #ff00a6;
+    color: #ffffff;
+}
+.poznaj-innowacje>a{
+    display: inline-block;
+    background-color: #00ff37;
+    color: #020202;
+}
+.druzyna{
+    display: inline-block;
+    margin: 30px 0px;
+}
